@@ -1,0 +1,149 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* --- Join Chat Styling --- */
+.join-chat-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.join-chat-container h2 {
+  margin-top: 0;
+}
+
+.join-chat-container input {
+  display: block;
+  width: 250px;
+  padding: 0.75rem;
+  margin: 1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+.join-chat-container button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* --- Main Chat Styling --- */
+.chat-container {
+  width: 100%;
+  max-width: 600px;
+  height: 90vh;
+  max-height: 700px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-header {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #eee;
+}
+
+.chat-header h2 {
+  margin: 0;
+}
+.chat-header p {
+  margin: 0;
+  color: #555;
+}
+
+.message-list {
+  flex-grow: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  list-style: none;
+  margin: 0;
+}
+
+.message-list li {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.message-user {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #888;
+  margin-bottom: 0.25rem;
+}
+
+.message-text {
+  padding: 0.75rem 1rem;
+  border-radius: 18px;
+  color: black;
+  margin: 0;
+  max-width: 75%;
+}
+
+/* My Message */
+.my-message {
+  align-items: flex-end;
+}
+.my-message .message-text {
+  background-color: #007bff;
+  color: white;
+  border-bottom-right-radius: 5px;
+}
+.my-message .message-user {
+  text-align: right;
+}
+
+/* Other Message */
+.other-message {
+  align-items: flex-start;
+}
+.other-message .message-text {
+  background-color: #e9e9eb;
+  border-bottom-left-radius: 5px;
+}
+
+.message-form {
+  display: flex;
+  padding: 1.5rem;
+  border-top: 1px solid #eee;
+}
+
+.message-form input {
+  flex-grow: 1;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 1rem;
+  margin-right: 0.5rem;
+}
+
+.message-form button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 20px;
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
